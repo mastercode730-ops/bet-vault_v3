@@ -11,6 +11,116 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'ipl-team-wise-records-all-10-franchises',
+    tag: 'IPL Records',
+    date: 'November 2026',
+    readTime: '9 min read',
+    title: 'IPL Team-Wise Records (2008–2026): Complete Franchise Breakdown from CSK to LSG',
+    excerpt: 'Comprehensive historical breakdown of all ten active IPL franchises across 19 seasons (2008–2026). Analyze title tallies, all-time win percentages, highest and lowest team totals, playoff records, and tactical evolutions.',
+    image: '/blog/ipl-team-wise-records.jpg',
+    content: `The nineteen seasons of the Indian Premier League (IPL) have overseen a massive statistical paradigm shift. Across the first fifteen editions from 2008 to 2022, team totals breaching the 200-run barrier never exceeded 18 in any single campaign. Fast forward through the modern high-scoring era, and that number surged to 37, 41, 52, and reached a record-shattering 65 instances during the IPL 2026 season.
+
+To truly understand franchise supremacy, an all-time evaluation of the ten active IPL teams—Chennai Super Kings (CSK), Mumbai Indians (MI), Royal Challengers Bengaluru (RCB), Kolkata Knight Riders (KKR), Sunrisers Hyderabad (SRH), Rajasthan Royals (RR), Delhi Capitals (DC), Punjab Kings (PBKS), Gujarat Titans (GT), and Lucknow Super Giants (LSG)—must examine championship silverware, all-time win percentages, scoring ceilings, and catastrophic collapses across all 19 seasons through 2026.
+
+For fans following match markets, pre-match odds, and franchise form when betting with a [Betting Id](https://betvaultcricket.com/), appreciating these structural records provides essential context before any toss takes place.
+
+![IPL Team-Wise Records (2008–2026): Complete Franchise Breakdown from CSK to LSG](/blog/ipl-team-wise-records.jpg)
+
+## Comparing Master Franchises (2008–2026)
+
+Below is the definitive all-time leaderboard of the ten active IPL franchises through the conclusion of the 2026 season (defunct teams such as Deccan Chargers, Pune Warriors India, Gujarat Lions, Rising Pune Supergiant, and Kochi Tuskers Kerala are excluded):
+
+| Franchise | Seasons | Titles | Finals | Matches | Won | Lost | Tied / NR | Win %* | Highest Total | Lowest Total |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Mumbai Indians (MI) | 19 | 5 | 6 | 291 | 155 | 132 | 4 | 54.0% | 247/9 | 87 |
+| Chennai Super Kings (CSK) | 17 | 5 | 10 | 266 | 148 | 116 | 2 | 56.1% | 246/5 | 79 |
+| Kolkata Knight Riders (KKR) | 19 | 3 | 4 | 278 | 140 | 131 | 7 | 51.7% | 272/7 | 67 |
+| Royal Challengers Bengaluru (RCB) | 19 | 2 | 5 | 286 | 143 | 137 | 6 | 51.1% | 263/5 | 49 |
+| Gujarat Titans (GT) | 5 | 1 | 3 | 77 | 47 | 30 | 0 | 61.0% | 233/3 | 89 |
+| Rajasthan Royals (RR) | 17 | 1 | 2 | 251 | 123 | 122 | 6 | 50.2% | 243/8 | 58 |
+| Sunrisers Hyderabad (SRH) | 14 | 1 | 3 | 211 | 102 | 104 | 5 | 49.5% | 287/3 | 86 |
+| Punjab Kings (PBKS) | 19 | 0 | 2 | 278 | 126 | 145 | 7 | 46.5% | 265/4 | 73 |
+| Delhi Capitals (DC) | 19 | 0 | 1 | 281 | 125 | 147 | 9 | 46.0% | 264/2 | 66 |
+| Lucknow Super Giants (LSG) | 5 | 0 | 0 | 72 | 34 | 36 | 2 | 48.6% | 257/5 | 82 |
+
+*\*Win percentage is calculated across decided matches (excluding No Results, with Super Over ties treated as half-wins in standard statistical ledgers).*
+
+## The Multi-Title Dynasties: CSK, MI, KKR, and RCB
+
+Four franchises hold the distinction of winning multiple IPL trophies, each guided by distinct strategic identities:
+
+### Chennai Super Kings (CSK)
+CSK stands as the undisputed benchmark of tournament consistency. In 17 seasons (having missed 2016 and 2017), Chennai qualified for 12 playoffs and reached a record 10 finals, clinching five titles (2010, 2011, 2018, 2021, and 2023). Their 56.1% win rate is the highest of any original 2008 franchise. CSK’s highest total of 246/5 against Rajasthan Royals in 2010 stood as their record for over 16 years, reflecting a Chepauk-based doctrine centered on spin strangulation, anchor stability, and middle-overs acceleration rather than blind boundary hunting.
+
+### Mumbai Indians (MI)
+Mumbai Indians are tied with CSK with five titles (2013, 2015, 2017, 2019, and 2020) and lead all franchises with 155 match victories. While CSK were masters of reaching finals, MI were lethal in winning them—converting five of six final appearances (an unmatched 83.3% conversion rate). MI also recorded the largest victory margin by runs in IPL history (146 runs against Delhi in 2017). However, the post-2020 mega-auction triggered turbulence, including wooden-spoon finishes in 2022 and 2024, and a 9th-place finish in 2026.
+
+### Kolkata Knight Riders (KKR)
+KKR secured three titles across two distinct eras of Gautam Gambhir’s leadership (as captain in 2012 and 2014, and as mentor in 2024). During their dominant 2024 campaign, KKR posted their franchise-record total of 272/7 against Delhi Capitals in Visakhapatnam and delivered the most one-sided final in tournament history, bowling out SRH for 113 and hunting down the target in 10.3 overs.
+
+### Royal Challengers Bengaluru (RCB)
+For 17 seasons, RCB’s narrative was burdened by three heartbreaking finals defeats (2009, 2011, 2016) and the lowest total in IPL history (49 all out against KKR in 2017). However, the franchise underwent a historic transformation in 2025 and 2026. Led by Rajat Patidar, Bengaluru captured their maiden IPL championship by defending six runs against PBKS in the 2025 final, before pulling off a stunning title defense against Gujarat Titans by five wickets on May 31, 2026, in Ahmedabad. RCB became only the third team in IPL history (after CSK and MI) to win back-to-back crowns, and they lead all teams with 43 totals of 200+.
+
+## One-Time Champions: GT, RR, and SRH
+
+### Gujarat Titans (GT)
+Since entering the league in 2022, Gujarat Titans boast the highest all-time win percentage in IPL history at 61.0% (47 wins in 77 matches). GT lifted the trophy in their debut season, finished runners-up in 2023 and 2026, and reached the playoffs in four of their five seasons. Their record team total of 233/3 against MI in the 2023 Qualifier 2 was headlined by Shubman Gill’s majestic 129.
+
+### Rajasthan Royals (RR)
+Inaugural champions under Shane Warne in 2008, the Royals have been a prolific talent incubator for nearly two decades. RR returned to the finals in 2022 and clinched playoff berths in 2024 and 2026. Vaibhav Sooryavanshi’s 97 off 29 balls in the 2026 Eliminator propelled RR to their all-time franchise-best 243/8. Conversely, RR holds two of the three lowest totals in IPL history (58 in 2009 and 59 in 2023, both against RCB).
+
+### Sunrisers Hyderabad (SRH)
+Since replacing Deccan Chargers in 2013, SRH won the 2016 title on the back of legendary bowling defenses before pivoting into the most explosive batting force in T20 history. SRH holds the top four highest team totals in IPL history: 287/3 vs RCB (2024), 286/6 vs RR (2025), 278/3 vs KKR (2025), and 277/3 vs MI (2024).
+
+## The Titleless Trio: PBKS, DC, and LSG
+
+Three active franchises have yet to lift the IPL trophy, yet they are responsible for some of the greatest batting spectacles in T20 history:
+
+### Punjab Kings (PBKS)
+PBKS hold the tournament record for the most 200+ run chases (10), including the two highest successful run chases in T20 history. After their world-record chase of 262 against KKR at Eden Gardens in 2024, PBKS shattered the record again by chasing 265 against Delhi Capitals at Arun Jaitley Stadium on April 25, 2026, reaching 265/4 in 18.5 overs. Despite two runners-up finishes (2014 and 2025), long-term inconsistency pegs their win rate at 46.5%.
+
+### Delhi Capitals (DC)
+Delhi Capitals hold the unwanted record of having played the most matches without lifting the trophy (281 games, 46.0% win rate). Their solitary final appearance came in 2020. On April 25, 2026, an unbeaten 152* off 67 balls from KL Rahul powered DC to 264/2 against PBKS—one of the finest knocks in league history—only for DC to end up on the losing side of a record chase.
+
+### Lucknow Super Giants (LSG)
+Entering alongside GT in 2022, LSG qualified for the Eliminator in their first two seasons before sliding to seventh in 2024 and 2025, and finishing tenth in 2026. LSG’s highest total of 257/5 came against PBKS at Mohali in 2023, while their lowest total is 82 against GT in 2022.
+
+## Using Team Records to Analyze Matches
+
+Raw win-loss numbers can be deceptive unless adjusted for ground dimensions and match phases:
+
+1. **Chasing vs. Defending Profiles:** Teams like PBKS and RR excel when chasing massive totals on true-bouncing decks, whereas GT and CSK historically maximize win probabilities by batting first and defending totals via spin choke.
+2. **Venue-Adjusted Scoring Rates:** A 210-run total at Bengaluru’s M. Chinnaswamy Stadium or Delhi’s Arun Jaitley Stadium is par in the Impact Player era, whereas 175 at Chennai’s MA Chidambaram Stadium remains an imposing defensive total. You can test and model team scoring efficiency directly with our [BetVault Cricket Strike Rate & Average Calculator](https://betvaultcricket.com/cricket-strike-rate-and-average-calculator-ipl-guide).
+3. **Auction Cycle Volatility:** Multi-year records demonstrate cultural stability, but three-year mega-auctions reset bowling depth and middle-order balance, making real-time squad analysis with an [Online betting id](https://betvaultcricket.com/) far more decisive than ten-year averages.
+
+## Frequently Asked Questions (FAQs)
+
+**Who has won the most IPL titles in history?**  
+Chennai Super Kings and Mumbai Indians share the record with 5 titles each. CSK won in 2010, 2011, 2018, 2021, and 2023; MI won in 2013, 2015, 2017, 2019, and 2020.
+
+**Which IPL team has the highest win percentage?**  
+Gujarat Titans hold the highest all-time win percentage at 61.0% (47 wins from 77 matches between 2022 and 2026). Among the original 2008 franchises, Chennai Super Kings lead with 56.1%.
+
+**What is the highest team total in IPL history?**  
+Sunrisers Hyderabad holds the all-time record with 287/3 against Royal Challengers Bengaluru at M. Chinnaswamy Stadium on April 15, 2024. SRH also holds the 2nd, 3rd, and 4th highest totals (286/6, 278/3, and 277/3).
+
+**What is the lowest team total in IPL history?**  
+Royal Challengers Bengaluru hold the record for the lowest total, bowled out for 49 in 9.4 overs against Kolkata Knight Riders at Eden Gardens on April 23, 2017.
+
+**What is the highest successful run chase in IPL history?**  
+The highest successful chase was achieved by Punjab Kings on April 25, 2026, scoring 265/4 in 18.5 overs to chase down Delhi Capitals’ 264/2 at Arun Jaitley Stadium in Delhi.
+
+**Which active IPL teams have never won the championship?**  
+Punjab Kings (runners-up in 2014 and 2025), Delhi Capitals (runners-up in 2020), and Lucknow Super Giants (playoffs in 2022 and 2023) are the three active teams yet to win an IPL title through 2026.
+
+**Which franchises have won back-to-back IPL titles?**  
+Three franchises have successfully defended their titles: Chennai Super Kings (2010–2011), Mumbai Indians (2019–2020), and Royal Challengers Bengaluru (2025–2026).
+
+## Conclusion
+
+Over 19 seasons, IPL greatness has balanced playoff clutch composure with modern batting firepower. Mumbai Indians and Chennai Super Kings built dynasties through unmatched finals pedigree, Gujarat Titans showcased modern analytical efficiency from day one, while Sunrisers Hyderabad and Punjab Kings redefined boundary limits in the Impact Player era. RCB's dramatic back-to-back crowns in 2025 and 2026 proved that even long-suffering franchises can rewrite their legacies in the modern T20 arena.`,
+  },
+  {
     slug: 'fastest-fifties-and-hundreds-in-ipl',
     tag: 'IPL Records',
     date: 'November 2026',
