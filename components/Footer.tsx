@@ -14,6 +14,7 @@ const quickLinks = [
 ];
 
 const blogLinks = [
+  { label: 'Fantasy Cricket Tips',      href: '/fantasy-cricket-tips-beginners-team-selection-basics' },
   { label: 'Toss Impact in T20',        href: '/toss-impact-in-t20-does-winning-the-toss-matter' },
   { label: 'All 10 IPL Teams Records',  href: '/ipl-team-wise-records-all-10-franchises' },
   { label: 'Fastest 50s & 100s in IPL', href: '/fastest-fifties-and-hundreds-in-ipl' },
