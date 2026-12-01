@@ -14,6 +14,7 @@ const quickLinks = [
 ];
 
 const blogLinks = [
+  { label: 'Toss Impact in T20',        href: '/toss-impact-in-t20-does-winning-the-toss-matter' },
   { label: 'All 10 IPL Teams Records',  href: '/ipl-team-wise-records-all-10-franchises' },
   { label: 'Fastest 50s & 100s in IPL', href: '/fastest-fifties-and-hundreds-in-ipl' },
   { label: 'Best IPL Bowling Figures',  href: '/best-bowling-figures-in-ipl-history' },

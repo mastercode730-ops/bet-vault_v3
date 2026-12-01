@@ -21,6 +21,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1.0,
     },
     {
+      url: `${baseUrl}/toss-impact-in-t20-does-winning-the-toss-matter`,
+      lastModified: currentDate,
+      changeFrequency: 'weekly' as const,
+      priority: 0.8,
+    },
+    {
       url: `${baseUrl}/ipl-team-wise-records-all-10-franchises`,
       lastModified: currentDate,
       changeFrequency: 'weekly' as const,
