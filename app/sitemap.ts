@@ -21,6 +21,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1.0,
     },
     {
+      url: `${baseUrl}/captain-vice-captain-selection-strategy-fantasy-cricket`,
+      lastModified: currentDate,
+      changeFrequency: 'weekly' as const,
+      priority: 0.8,
+    },
+    {
       url: `${baseUrl}/fantasy-cricket-tips-beginners-team-selection-basics`,
       lastModified: currentDate,
       changeFrequency: 'weekly' as const,

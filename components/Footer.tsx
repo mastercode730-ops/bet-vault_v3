@@ -14,6 +14,7 @@ const quickLinks = [
 ];
 
 const blogLinks = [
+  { label: 'Captain & VC Strategy',     href: '/captain-vice-captain-selection-strategy-fantasy-cricket' },
   { label: 'Fantasy Cricket Tips',      href: '/fantasy-cricket-tips-beginners-team-selection-basics' },
   { label: 'Toss Impact in T20',        href: '/toss-impact-in-t20-does-winning-the-toss-matter' },
   { label: 'All 10 IPL Teams Records',  href: '/ipl-team-wise-records-all-10-franchises' },
