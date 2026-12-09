@@ -11,6 +11,111 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'ipl-auction-rules-purse-rtm-retention-slabs',
+    tag: 'IPL Rules',
+    date: 'December 2026',
+    readTime: '8 min read',
+    title: 'IPL Auction Rules Explained: Purse, RTM, Retention and Slabs',
+    excerpt: 'Master the BCCI salary cap and player acquisition rules for the 2025–2027 IPL cycle. Understand the ₹120 crore purse, 75% spending floor, retention deduction slabs, uncapped player rules, updated Right to Match (RTM) counter-bidding, and base-price increments.',
+    image: '/blog/ipl-auction-rules-guide.jpg',
+    content: `The IPL auction room often looks chaotic on television, yet every paddle raised is governed by a strict mathematical framework established by the Board of Control for Cricket in India (BCCI). Under the revised player regulations for the 2025–2027 cycle, the IPL Governing Council raised each franchise’s salary purse to **₹120 crore**, expanded pre-auction retention limits to **six players**, and overhauled the Right to Match (RTM) mechanism.
+
+For Indian cricket fans, fantasy analysts, and [Betting Id](https://betvaultcricket.com/) users alike, understanding these financial regulations explains why franchises let proven match-winners enter the pool while aggressively bidding on uncapped domestic specialists.
+
+![IPL Auction Rules Explained: Purse, RTM, Retention and Slabs](/blog/ipl-auction-rules-guide.jpg)
+
+## 1. Mega Auction vs. Mini Auction: Two Different Cycles
+
+Under BCCI regulations, IPL squad building operates on a three-year cycle consisting of one mega auction followed by two annual mini auctions—each serving a distinct competitive purpose:
+
+- **Mega Auction:** Held once every three years to preserve competitive balance across all ten franchises. Teams must release the bulk of their roster, retain only a protected core via retentions and RTM cards, and rebuild a squad of 18 to 25 players (including a maximum of eight overseas cricketers).
+- **Mini Auction:** Conducted in the intervening two seasons, mini auctions allow franchises to retain as many players as desired provided total salaries remain under the cap. Because clubs enter with largely settled cores and target only specific gaps, mini auctions routinely trigger inflated bidding wars for scarce overseas fast bowlers and death-overs finishers.
+
+## 2. Salary Purse and the Minimum Spending Floor
+
+For the 2025–2027 BCCI cycle, each franchise operates with a total annual salary cap of **₹120 crore**. Unlike European football transfer systems—where transfer fees go to selling clubs—the IPL purse reflects the combined annual player salaries a franchise may commit.
+
+Two strict financial guardrails apply throughout auction bidding:
+
+- **Hard Purse Ceiling:** A franchise may never exceed its ₹120 crore limit. For example, if a team has ₹4.5 crore remaining and still needs two signings to hit the mandatory minimum squad size of 18 players, its maximum allowed bid on the next player must preserve enough funds to cover the base price of the final open slot.
+- **75% Minimum Spending Floor:** Every franchise must commit at least 75% of its total salary cap (**₹90 crore** out of ₹120 crore). Unspent cash below ₹120 crore stays with the franchise owners and cannot be rolled into next year’s mini auction—though purse money freed up by releasing contracted players prior to a mini auction does become available again.
+
+Additionally, starting from 2025, the BCCI introduced a separate match-fee pool outside the ₹120 crore auction purse: every player in the playing squad earns **₹7.5 lakh per match**, totaling ₹1.05 crore across a full 14-match league campaign.
+
+## 3. Retention Rules and Mandatory Deduction Slabs
+
+Ahead of a mega auction, franchises can lock in up to **six players** from their previous squad through direct pre-auction retentions, RTM cards at the auction table, or a combination of both.
+
+Under the 2025–2027 policy, teams may retain a maximum of **five capped players** (Indian or overseas combined) and up to **two uncapped Indian players**. To prevent franchises from shielding star salaries off-ledger, the BCCI enforces fixed deductions from the ₹120 crore purse for every retained slot:
+
+| Retention Slot | Mandatory Purse Deduction (INR) | Strategic Impact on Franchise Budget |
+| :--- | :--- | :--- |
+| Capped Retention 1 | ₹18 crore | Reserves marquee captain or primary match-winner |
+| Capped Retention 2 | ₹14 crore | Locks in a second core international or Indian starter |
+| Capped Retention 3 | ₹11 crore | Secures a high-value middle-order batter or pace leader |
+| Capped Retention 4 | ₹18 crore | Steep jump discourages hoarding four top-tier stars |
+| Capped Retention 5 | ₹14 crore | Retaining all five capped slots deducts ₹75 crore total |
+| Uncapped Indian Player | ₹4 crore (per player, max 2) | High-value loophole for domestic talent and veterans |
+
+Notice the sharp cost jump at Slot 4: retaining three capped stars deducts ₹43 crore, leaving ₹77 crore for the auction table. Retaining four or five capped players deducts ₹61 crore or ₹75 crore respectively—leaving well under half the purse to sign 13 to 20 remaining squad members.
+
+### The Uncapped Player Rule
+
+Any Indian cricketer who has not played international cricket (Tests, ODIs, or T20Is) before the relevant season qualifies as uncapped at a fixed ₹4 crore deduction. Ahead of the 2025 mega auction, the BCCI also reinstated a clause classifying any capped Indian player as uncapped if they have not featured in the starting XI of an international match across the preceding five calendar years and hold no BCCI central contract.
+
+If a franchise pays a retained player above the official slab (for instance, ₹21 crore for Retention 1), the actual higher amount is deducted from the purse. If a lower salary is negotiated, the full mandatory slab deduction still applies.
+
+## 4. How the Right to Match (RTM) Card Works
+
+An RTM card lets a franchise reclaim a player from its previous season’s roster immediately after rivals conclude open bidding for that player on the auction floor. A team’s RTM count equals **six minus the number of pre-auction retentions** used.
+
+To prevent franchises from waiting passively to re-sign stars below true market value, the BCCI added a **counter-bid step** to the RTM workflow:
+
+- **Initial Hammer Falls:** Rival teams bid up an eligible player until the highest bidder wins—for example, Team B at **₹8 crore**.
+- **RTM Option Offered:** The auctioneer asks the player’s previous franchise (Team A) whether it wishes to exercise an RTM card.
+- **Final Counter-Bid:** If Team A confirms yes, Team B receives one opportunity to raise its bid to any figure—say from **₹8 crore to ₹10.5 crore**.
+- **Final Decision:** Team A must then match the raised **₹10.5 crore** counter-bid to reclaim the player, or walk away and leave Team B locked into paying ₹10.5 crore.
+
+This counter-bid rule forces original teams to pay genuine market value while punishing rival franchises that inflate bids above their own valuation.
+
+## 5. Auction Base-Price Slabs and Bidding Increments
+
+Every cricketer entering the IPL auction registers under an official BCCI reserve base price—the minimum opening bid permitted:
+
+- **Highest Capped Slab:** ₹2 crore (preferred by established international starters and marquee Indian stars).
+- **Upper-Mid Capped Slabs:** ₹1.5 crore, ₹1.25 crore, and ₹1 crore.
+- **Entry Capped Slabs:** ₹75 lakh and ₹50 lakh.
+- **Uncapped Slabs:** ₹30 lakh (the baseline floor for uncapped domestic talent in the 2025–2027 cycle, raised from ₹20 lakh), ₹40 lakh, and ₹50 lakh.
+
+During live bidding, auctioneers raise prices in standardized increments—starting at ₹5 lakh or ₹10 lakh in lower brackets before stepping up to ₹20 lakh and ₹25 lakh once bidding crosses ₹1 crore and ₹2 crore respectively.
+
+For analysts evaluating squad depth on [BetVault Cricket](https://betvaultcricket.com/), tracking remaining team purses alongside base-price tiers reveals which franchises hold realistic buying power during the fast-paced accelerated rounds. Communities studying team balance for [Online id Betting](https://betvaultcricket.com/) pay close attention to accelerated rounds, where late ₹30 lakh to ₹75 lakh bargains often shape season-long bench strength.
+
+## Frequently Asked Questions (FAQs)
+
+**How many players can an IPL franchise retain ahead of a mega auction?**  
+Franchises may retain up to six players total across direct pre-auction retentions and RTM cards combined—comprising a maximum of five capped players and up to two uncapped Indian players.
+
+**What happens if a franchise does not spend its full ₹120 crore purse?**  
+Every team must spend at least 75% of the salary cap (₹90 crore) by the end of the auction. Any unspent funds below ₹120 crore remain with the franchise owners and cannot be carried forward as bonus purse into the next season’s mini auction.
+
+**Can an RTM card be used on an uncapped player?**  
+Yes, as long as the franchise has not already used both of its uncapped retention slots prior to the auction and still holds an available RTM card out of its six total retention/RTM slots.
+
+**Why are Retention 4 and Retention 5 more expensive than Retention 3?**  
+Under the 2025–2027 BCCI slab schedule, Retention 3 deducts ₹11 crore while Retention 4 jumps to ₹18 crore and Retention 5 deducts ₹14 crore. This steep penalty is designed to discourage teams from hoarding five superstar players and keep top talent circulating in the auction pool.
+
+**Does a player’s base price cap their final auction salary?**  
+No. Base price only establishes the opening minimum bid. Once two or more franchises enter a bidding war, a player’s final contract can climb as high as the bidding teams’ remaining purse allows while reserving minimum funds for remaining squad slots.
+
+**Are IPL auction prices paid once or every season?**  
+Auction bids and retention slab figures represent annual player salaries paid for each season the player remains contracted to the franchise during that cycle.
+
+## Putting Auction Rules Into Match-Day Context
+
+The IPL auction rewards franchises that approach the ₹120 crore purse as a disciplined resource-allocation puzzle rather than a celebrity showcase. Teams that commit too much of their budget to four or five marquee retentions often enter the business end of the season with thin bowling reserves, while balanced rosters pairing ₹14 crore–₹18 crore anchors with ₹30 lakh–₹4 crore uncapped domestic contributors stay resilient across 14 league fixtures. Evaluating how much purse a franchise allocated to its top three slots versus bench depth remains one of the clearest pre-season indicators of championship readiness.`,
+  },
+  {
     slug: 'captain-vice-captain-selection-strategy-fantasy-cricket',
     tag: 'Fantasy Strategy',
     date: 'December 2026',

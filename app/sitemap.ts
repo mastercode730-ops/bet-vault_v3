@@ -21,6 +21,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1.0,
     },
     {
+      url: `${baseUrl}/ipl-auction-rules-purse-rtm-retention-slabs`,
+      lastModified: currentDate,
+      changeFrequency: 'weekly' as const,
+      priority: 0.8,
+    },
+    {
       url: `${baseUrl}/captain-vice-captain-selection-strategy-fantasy-cricket`,
       lastModified: currentDate,
       changeFrequency: 'weekly' as const,
