@@ -168,6 +168,13 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                   </h3>
                 );
               }
+              if (para.startsWith('#### ')) {
+                return (
+                  <h4 key={i} style={{ fontFamily: 'Space Grotesk, sans-serif', fontWeight: 700, fontSize: '15px', color: '#CBD5E1', marginTop: '20px', marginBottom: '8px' }}>
+                    {renderInline(para.replace('#### ', ''))}
+                  </h4>
+                );
+              }
               if (para.startsWith('> ')) {
                 const quoteText = para.split('\n').map(l => l.replace(/^>\s?/, '')).join('\n');
                 return (

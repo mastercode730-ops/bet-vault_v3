@@ -14,6 +14,7 @@ const quickLinks = [
 ];
 
 const blogLinks = [
+  { label: 'IPL Points Table & NRR',    href: '/ipl-points-table-nrr-qualification-explained' },
   { label: 'IPL Auction Rules Guide',   href: '/ipl-auction-rules-purse-rtm-retention-slabs' },
   { label: 'Captain & VC Strategy',     href: '/captain-vice-captain-selection-strategy-fantasy-cricket' },
   { label: 'Fantasy Cricket Tips',      href: '/fantasy-cricket-tips-beginners-team-selection-basics' },

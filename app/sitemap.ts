@@ -21,6 +21,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1.0,
     },
     {
+      url: `${baseUrl}/ipl-points-table-nrr-qualification-explained`,
+      lastModified: currentDate,
+      changeFrequency: 'weekly' as const,
+      priority: 0.8,
+    },
+    {
       url: `${baseUrl}/ipl-auction-rules-purse-rtm-retention-slabs`,
       lastModified: currentDate,
       changeFrequency: 'weekly' as const,

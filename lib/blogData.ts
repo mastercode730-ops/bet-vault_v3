@@ -11,6 +11,121 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'ipl-points-table-nrr-qualification-explained',
+    tag: 'IPL Points Table',
+    date: 'December 2026',
+    readTime: '7 min read',
+    title: 'IPL Points Table Explained: How Net Run Rate (NRR) and Playoff Qualification Work',
+    excerpt: 'Understand how the 10-team IPL points table, Net Run Rate (NRR), BCCI tie-breaker hierarchy (Section 16.10), all-out penalties, Super Over rules, and DLS par targets decide who qualifies for the playoffs.',
+    image: '/blog/ipl-points-table-nrr-qualification.jpg',
+    content: `Every May, the final week of the Indian Premier League turns into a tense mathematical sprint where a single boundary in the 19th over or a late wicket decides which franchise clinches Qualifier 1. Since the league expanded to ten teams in 2022, the race for the top four playoff spots routinely leaves three or four teams deadlocked on 14 or 16 points—making Net Run Rate (NRR) the ultimate decider.
+
+For Indian cricket fans tracking live standings, analysts studying team trends, and fantasy players using match hubs alongside an [Online Cricket Id](https://betvaultcricket.com/), the points table involves far more than tallying wins and losses. Understanding how the BCCI calculates NRR instantly explains why captains accelerate recklessly in dead chases or bat out overs defensively when defeat is certain.
+
+![IPL Points Table Explained: How Net Run Rate (NRR) and Playoff Qualification Work](/blog/ipl-points-table-nrr-qualification.jpg)
+
+## How the IPL League Structure and Points System Work
+
+Under the 10-team format, each franchise plays **14 league-stage fixtures**—seven at home and seven away—split across two virtual groups of five teams to balance the schedule. Match points are awarded under official IPL Playing Conditions as follows:
+
+| Match Outcome | Points Awarded | Impact on Net Run Rate (NRR) |
+| :--- | :--- | :--- |
+| Win (including Super Over win) | 2 points | Included (uses the 20-over main match totals only) |
+| Loss (including Super Over loss) | 0 points | Included (uses the 20-over main match totals only) |
+| No Result / Abandoned Match | 1 point each | Excluded completely from NRR calculations |
+| Tied Match (if Super Over cannot be completed) | 1 point each | Included (both teams’ main match totals cancel out) |
+
+With 14 games per team, the theoretical ceiling is 28 points. Across the 10-team era, **16 points (eight wins)** almost guarantees a playoff berth, while **14 points (seven wins)** typically puts teams into an NRR tie-breaker battle for the final spot. In congested mid-table seasons where top seeds dominate early, even 12 points can keep a team mathematically alive.
+
+## The Exact Net Run Rate (NRR) Formula
+
+Net Run Rate measures how fast a team scores runs per over compared to how quickly it concedes runs across the **entire tournament**. Crucially, NRR is **not** an average of single-match run rates; the BCCI sums cumulative runs and cumulative overs across all completed league matches:
+
+> **NRR = (Total Runs Scored by Team ÷ Total Overs Faced by Team) − (Total Runs Conceded by Team ÷ Total Overs Bowled by Team)**
+
+### Step-by-Step Mathematical Example
+
+Suppose Mumbai Indians play two matches in the opening week:
+
+- **Match 1:** Mumbai scores 190/5 in 20.0 overs; their opponent scores 170/8 in 20.0 overs.
+- **Match 2:** Mumbai’s opponent scores 160/6 in 20.0 overs; Mumbai chases the target, finishing on 162/4 in 18.2 overs.
+
+Remember that partial overs convert into base-6 fractions rather than straight decimals: **18.2 overs** equals 18 + (2 ÷ 6) = **18.333 overs**, not 18.20.
+
+#### 1. Calculate Batting Scoring Rate
+- **Total Runs Scored:** 190 + 162 = **352 runs**
+- **Total Overs Faced:** 20.0 + 18.333 = **38.333 overs**
+- **Scoring Rate:** 352 ÷ 38.333 = **9.182 runs per over**
+
+#### 2. Calculate Bowling Conceding Rate
+- **Total Runs Conceded:** 170 + 160 = **330 runs**
+- **Total Overs Bowled:** 20.0 + 20.0 = **40.0 overs**
+- **Conceding Rate:** 330 ÷ 40.0 = **8.250 runs per over**
+
+#### 3. Compute Net Run Rate
+- **NRR:** 9.182 − 8.250 = **+0.932**
+
+Because later games add to a larger cumulative overs denominator, early-season blowouts create massive NRR swings, whereas a 50-run win in Match 13 moves the needle far more gradually.
+
+## Three Critical NRR Rules Most Fans Miss
+
+Casual viewers often miscalculate live NRR projections on fantasy trackers or platforms linked to an [Online betting id](https://betvaultcricket.com/) because three official clauses override raw scorecard overs:
+
+### 1. The All-Out Rule
+
+When a team is bowled out before finishing its full 20 overs, NRR calculations still charge the team with the **full 20-over quota** rather than actual overs batted. For example, if Royal Challengers Bengaluru are dismissed for 110 in 15.4 overs, their scoring rate for that innings is recorded as **110 ÷ 20 = 5.50**, not 110 ÷ 15.667 = 7.02. Meanwhile, if the chasing side knocks off 111 in 12.0 overs, the winners only get charged for 12 overs—generating a massive NRR surge.
+
+### 2. Zero NRR Impact from Super Overs
+
+When a tied match goes to a Super Over, the winner collects 2 points while the loser gets 0, but **runs scored and balls bowled in the Super Over are excluded from NRR**. Since both teams finished the 20-over regulation match with identical run totals (and identical 20-over quotas if all out), a Super Over match delivers a net **0.000** impact on both sides’ seasonal NRR.
+
+### 3. DLS Adjustments in Rain-Affected Matches
+
+If rain shortens the second innings and the Duckworth-Lewis-Stern (DLS) method assigns a revised target, Team A’s first-innings score is retroactively scaled down to **Team B’s revised DLS target minus 1 run** across Team B’s revised over allocation. For instance, if Team A scored 200 in 20 overs, rain reduced Team B’s chase to 10 overs, and the revised DLS target became 115, Team A is officially credited with **114 runs in 10 overs** in the NRR ledger.
+
+## Playoff Qualification and Official Tie-Breaker Hierarchy
+
+Finishing inside the top four qualifies a franchise for the IPL Page Playoff bracket, which awards a vital second life to the top two seeds:
+
+- **Qualifier 1 (1st vs. 2nd):** The winner advances straight to the Final; the loser drops into Qualifier 2 for a second shot.
+- **Eliminator (3rd vs. 4th):** The winner advances to Qualifier 2; the loser is eliminated immediately.
+- **Qualifier 2:** The loser of Qualifier 1 meets the winner of the Eliminator to decide the second finalist.
+
+Whenever two or more franchises finish level on match points after 14 games, Section 16.10 of the IPL Playing Conditions enforces this strict tie-breaker hierarchy:
+
+- **More League Wins:** The team with more outright victories ranks higher (for example, 7 wins + 0 no-results beats 6 wins + 2 no-results despite both holding 14 points).
+- **Higher Net Run Rate (NRR):** Calculated across all completed league-stage matches.
+- **Head-to-Head Record:** Points earned in direct league meetings between the tied teams, followed by NRR within those specific head-to-head fixtures.
+- **Drawing of Lots:** Conducted by the IPL Governing Council if every statistical metric remains identical.
+
+## Tactical Implications: How NRR Shapes Late-Season Strategy
+
+NRR does more than break ties—it actively dictates batting tempo and bowling changes during the final fortnight of the league stage.
+
+When chasing a modest target of 150, batters frequently keep accelerating in overs 12–15 even when the required rate sits below four runs per over. Wrapping up a chase in 15 overs instead of 19 saves four overs from the team’s cumulative denominator—effectively banking the NRR equivalent of roughly 30 bonus runs. Conversely, when a chasing side sits in a hopeless position at 18 overs with two wickets remaining, batters routinely bat out the final two overs for low-risk singles to avoid getting bowled out and triggering the 20-over all-out penalty.
+
+## Frequently Asked Questions (FAQs)
+
+**Does a Super Over win change a team’s Net Run Rate in the IPL?**  
+No. The Super Over determines who receives the 2 match points, but runs and deliveries from the Super Over itself are completely excluded from NRR calculations.
+
+**Why does batting first and winning big help NRR so much?**  
+Winning by 70 runs after batting first creates a 70-run gap across an identical 20-over denominator for both teams. By comparison, winning a tight chase in 19.5 overs leaves almost no difference between runs scored and runs conceded.
+
+**How does a washed-out match affect NRR and playoff qualification?**  
+A No Result awards 1 point to each side and is ignored completely in NRR calculations. However, losing a potential 2-point win to rain can still hurt if a rival finishes on the same total points with more outright wins.
+
+**Does hitting a six to win by 1 run affect the NRR calculation?**  
+Yes. All runs scored off the winning delivery—including a six when only 1 run was needed—count toward the batting team’s cumulative total runs scored, giving a slight NRR edge over winning with a single.
+
+**Are IPL NRR rules different from ICC T20 World Cup NRR rules?**  
+No. The IPL Playing Conditions follow the standard ICC T20 international NRR regulations, including full 20-over attribution on all-out innings and DLS par-score adjustments for rain-shortened matches.
+
+## Measuring the Final Week Without Guesswork
+
+In a 10-team league where a single win often separates 2nd place from 6th place, Net Run Rate acts like an invisible extra half-point built into every match. Franchises that shrug off heavy April defeats frequently regret those lost overs when May arrives and dressing-room calculators come out. Fans following live standings, tournament rules, and fixture schedules on [BetVault Cricket](https://betvaultcricket.com/) can anticipate playoff shifts early simply by watching overs bowled and all-out penalties.`,
+  },
+  {
     slug: 'ipl-auction-rules-purse-rtm-retention-slabs',
     tag: 'IPL Rules',
     date: 'December 2026',
